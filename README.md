@@ -26,6 +26,11 @@ yarn install
 yarn run build
 ```
 
+The build disables Node's experimental web storage when supported, avoiding
+server-rendering warnings. This does not affect storage in visitors' browsers.
+It also disables Docusaurus's optional update notification, which otherwise
+requires Yarn to be installed even when building with npm.
+
 ## Update
 
 Update package.json with new versions
